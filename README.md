@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Hamsa Murthy Chess Coaching
 
 A Next.js App Router site for online and Bangalore-based chess coaching. The editable marketing content lives in `src/config/siteConfig.ts`.
@@ -19,3 +20,6 @@ A Next.js App Router site for online and Bangalore-based chess coaching. The edi
 - `public/images/`: generated hero fallback artwork.
 
 Replace every `[ADD ...]` and `[SAMPLE ...]` value in the site config before launch. Set `NEXT_PUBLIC_SITE_URL` to the final domain and configure the three Resend variables in local and Vercel environments.
+=======
+# HM-Chess
+>>>>>>> a1dc98cec28276a0672dc1fb015ebe8a83b196c0
